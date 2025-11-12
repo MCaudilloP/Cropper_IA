@@ -1,0 +1,42 @@
+2025-11-11 16:43:41,854 - INFO - ================================================================================
+2025-11-11 16:43:41,855 - INFO - INICIO DEL PIPELINE DE SEGMENTACIÓN Y RECORTE
+2025-11-11 16:43:41,856 - INFO - ================================================================================
+2025-11-11 16:43:41,857 - INFO - Modo: EJECUCIÓN REAL
+2025-11-11 16:43:41,857 - INFO - Log guardado en: /home/carlos/Documents/croper_Opencv/output_crops/process_log.txt
+2025-11-11 16:43:41,883 - INFO - Cargando modelo desde: /home/carlos/Documents/croper_Opencv/transunet_3class.keras
+2025-11-11 16:43:43,437 - INFO - ✅ Modelo cargado exitosamente
+2025-11-11 16:43:43,438 - INFO -    Input shape: (None, 256, 256, 3)
+2025-11-11 16:43:43,439 - INFO -    Output shape: (1, 256, 256, 3)
+2025-11-11 16:43:43,439 - INFO - Tamaño de entrada detectado: (256, 256)
+2025-11-11 16:43:43,439 - INFO - Canales de salida detectados: 3
+2025-11-11 16:43:43,493 - INFO - ================================================================================
+2025-11-11 16:43:43,494 - INFO - INICIANDO PIPELINE PRINCIPAL
+2025-11-11 16:43:43,495 - INFO - ================================================================================
+2025-11-11 16:43:43,499 - INFO - 📊 Límite de carpetas aplicado: 1/571
+2025-11-11 16:43:43,501 - INFO - Carpetas a procesar: 1
+2025-11-11 16:43:43,501 - INFO -   - batch_000001F
+2025-11-11 16:43:43,512 - INFO - 
+================================================================================
+2025-11-11 16:43:43,512 - INFO - Procesando carpeta: batch_000001F
+2025-11-11 16:43:43,513 - INFO - Ruta: /home/carlos/Documents/data/crude/batch_000001F
+2025-11-11 16:43:43,513 - INFO - ================================================================================
+2025-11-11 16:43:43,514 - INFO - Subdirectorios/archivos encontrados: 1
+2025-11-11 16:43:43,525 - DEBUG - Using selector: EpollSelector
+2025-11-11 16:43:43,527 - INFO - Procesando primeras 10 imágenes de batch_000001F
+2025-11-11 16:43:50,348 - INFO - ✅ Guardado: batch_000001F_processed_batch_000001F.zip (10 crops)
+2025-11-11 16:43:50,373 - INFO - 
+✅ CSV guardado: /home/carlos/Documents/croper_Opencv/output_crops/processing_report.csv
+2025-11-11 16:43:50,374 - INFO - 
+================================================================================
+2025-11-11 16:43:50,375 - INFO - RESUMEN FINAL
+2025-11-11 16:43:50,375 - INFO - ================================================================================
+2025-11-11 16:43:50,375 - INFO - Fuentes procesadas: 1
+2025-11-11 16:43:50,376 - INFO - Imágenes totales: 10
+2025-11-11 16:43:50,376 - INFO - Crops generados: 10
+2025-11-11 16:43:50,376 - INFO - Sin máscara: 0
+2025-11-11 16:43:50,377 - INFO - Demasiado pequeños: 0
+2025-11-11 16:43:50,377 - INFO - Errores: 0
+2025-11-11 16:43:50,378 - INFO - Tasa de éxito: 100.00%
+2025-11-11 16:43:50,378 - INFO - ================================================================================
+2025-11-11 16:43:50,378 - INFO - PIPELINE COMPLETADO
+2025-11-11 16:43:50,379 - INFO - ================================================================================
